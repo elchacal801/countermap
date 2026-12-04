@@ -1,6 +1,6 @@
 {
   "generated_by": "countermap/0.2.2 (+https://github.com/elchacal801/countermap)",
-  "generated_at": "2026-11-24T17:37:24+00:00",
+  "generated_at": "2026-12-04T14:45:22+00:00",
   "sources": [
     {
       "key": "attack-enterprise",
@@ -32,9 +32,9 @@
     },
     {
       "key": "atlas",
-      "version": "2026.10",
-      "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.10.yaml",
-      "sha256": "ac41ee9f99a47084ba5fdfc77ae83a28687e12390240fffeb37df7914ffe142d",
+      "version": "2026.11",
+      "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.11.yaml",
+      "sha256": "e35c866d6a8758643a81c0bb78b83516d96d60eb4f0a7044379ea9e4d500d3ce",
       "optional": false
     },
     {
