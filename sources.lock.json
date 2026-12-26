@@ -1,26 +1,26 @@
 {
   "generated_by": "countermap/0.2.2 (+https://github.com/elchacal801/countermap)",
-  "generated_at": "2026-11-24T17:37:24+00:00",
+  "generated_at": "2026-12-26T12:55:34+00:00",
   "sources": [
     {
       "key": "attack-enterprise",
-      "version": "20.1",
-      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json",
-      "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+      "version": "20.2",
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.2.json",
+      "sha256": "3c1241303e9bac247574e1754c37cb0c21358b322fa95e6475c454c279b0a577",
       "optional": false
     },
     {
       "key": "attack-ics",
-      "version": "20.1",
-      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.1.json",
-      "sha256": "3f6448369f9135ade84ff6437479441530d0b262f910dca991879a7146b524ff",
+      "version": "20.2",
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.2.json",
+      "sha256": "df02e5c9dc2f0396e99d0db2328154f35e63ebb61f4b95d5accd34a51196c6ef",
       "optional": false
     },
     {
       "key": "attack-mobile",
-      "version": "20.1",
-      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.1.json",
-      "sha256": "632e2ec40848394f9873a7a3485fc32f92b861a4e7271f7e88e0cb02f11bb6af",
+      "version": "20.2",
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.2.json",
+      "sha256": "1b080278cec6e4bbff99dd033df55aac3103bbcda1cb3ffe34277178c9c73288",
       "optional": false
     },
     {
@@ -32,9 +32,9 @@
     },
     {
       "key": "atlas",
-      "version": "2026.10",
-      "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.10.yaml",
-      "sha256": "ac41ee9f99a47084ba5fdfc77ae83a28687e12390240fffeb37df7914ffe142d",
+      "version": "2026.12",
+      "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.12.yaml",
+      "sha256": "bfb8d17d7f9759a56e72cb036815c3d9d167e30d7f49c1165ca8ef1580e7ffe8",
       "optional": false
     },
     {
